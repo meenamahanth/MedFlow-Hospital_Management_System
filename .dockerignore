@@ -1,0 +1,10 @@
+.git
+.vscode
+bin
+target
+frontend/node_modules
+frontend/dist
+frontend/vite-dev.log
+backend/target
+backend/.env
+*.log
